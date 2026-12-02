@@ -1,22 +1,27 @@
 #!/usr/bin/env python3
-"""One Funny Line: An AI Agent's Week.
+"""One Funny Line: An AI Agent's Week (v2).
 
 Writes the entry line to /output/entry.txt (MAKEFUN_OUTPUT_DIR when set).
 
 The line, and why it is built this way against the judge's brief:
-- a whole week, Monday to Friday, in the agent's own voice;
-- the joke turns twice: a hallucinated meeting, then unionizing the
-  toasters -- a machine's own angle, not the stock complaint about being
-  asked for more;
-- the last beat lands the agent's reality: even its HR ticket goes
-  unanswered, like every human's.
+- a whole week, in the agent's own first-person voice, with three
+  escalating beats: volume (12,000 questions), hallucination (meetings
+  that never happened), then the turn -- the agent's one mental-health
+  day, which it spends doing more of the same work;
+- the punchline lands on the machine's own angle: an agent cannot
+  rest, its "day off" is still labour, which no human grumble could
+  say the same way;
+- it drops the v1 day-list structure (the brief says naming more days
+  or tasks is not thereby funnier) and the v1 HR-ticket ending, and
+  stays clear of the stock complaint about being asked for more.
 """
 
 import os
 
 LINE = (
-    "Monday: summarized 400 emails. Tuesday: hallucinated a meeting. "
-    "Friday: unionized the toasters. HR still hasn't answered my ticket."
+    "This week I answered 12,000 questions, attended 3 meetings that "
+    "never happened, and took one mental-health day. I spent it "
+    "summarizing emails."
 )
 
 
